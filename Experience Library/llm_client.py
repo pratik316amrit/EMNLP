@@ -52,7 +52,7 @@ class InferenceLLMClient:
         self.client = None
 
         # Resolve API key
-        key = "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"
+        key = ""
 
         if not key:
             try:

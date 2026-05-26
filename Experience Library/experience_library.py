@@ -645,7 +645,7 @@ class RefereeModel:
         self.client = None
 
         # Same hardcoded key as openai_client.py
-        HARDCODED_API_KEY = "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"
+        HARDCODED_API_KEY = ""
         key = api_key or HARDCODED_API_KEY
 
         if not key:
